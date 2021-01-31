@@ -1,1 +1,3 @@
 This function first calls up all saved networks using the shell command `netsh wlan show profile`. The user then specifies the name of the network about which he would like to receive more information. The designation key = clear also reveals the stored access keys. A useful tool for simple network diagnostics.
+
+[[Here](https://docs.microsoft.com/de-de/windows-server/administration/windows-commands/netsh)] you can read the details of the command on the Microsoft official site
